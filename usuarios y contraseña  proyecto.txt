@@ -1,0 +1,25 @@
+Administrador:
+
+Nombre de usuario: admin
+Contraseña: admin123
+Nombre completo: Admin User
+Alumno 1:
+
+Nombre de usuario: alumno1
+Contraseña: pass1
+Nombre completo: Alumno Uno
+Alumno 2:
+
+Nombre de usuario: alumno2
+Contraseña: pass2
+Nombre completo: Alumno Dos
+Alumno 3:
+
+Nombre de usuario: alumno3
+Contraseña: pass3
+Nombre completo: Alumno Tres
+Administrador 2:
+
+Nombre de usuario: admin2
+Contraseña: admin234
+Nombre completo: Admin Dos
